@@ -1,4 +1,4 @@
-Custom Singles or Doubles
+Custom Singles or Doubles.
 
 Numeric stat spreads use HP / Atk / Def / SpA / SpD / Spe. An em dash indicates an unspecified field.
 
