@@ -1,4 +1,4 @@
-Singles or Doubles battle with a Lv. 84–86 team.
+Custom Singles or Doubles.
 
 Numeric stat spreads use HP / Atk / Def / SpA / SpD / Spe. An em dash indicates an unspecified field.
 
