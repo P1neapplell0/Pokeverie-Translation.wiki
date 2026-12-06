@@ -1,0 +1,13 @@
+- [Home](Home)
+- 冠军
+  - [困难](champion-hard)
+  - [普通](champion-standard)
+- 天王
+  - [困难](elite-four-hard)
+  - [普通](elite-four-standard)
+- 道馆主
+  - [困难](gym-leaders-hard)
+  - [普通](gym-leaders-standard)
+- Yoyo（两种难度共用配队）
+  - [困难](yoyo)
+  - [普通](yoyo)
